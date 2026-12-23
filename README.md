@@ -86,7 +86,7 @@ Run the script:
 
     chmod +x build-trixie.sh
 
-    ./build-trixie.sh
+    ./build_trixie.sh
 
 Open a terminal or command prompt in the directory containing snowybot
     
