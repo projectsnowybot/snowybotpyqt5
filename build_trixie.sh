@@ -1,13 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
+sudo apt update && sudo apt install -y pyinstaller python3-cryptography python3-qasync python3-pip python3-pyqt5 python3-pyqt5.qtwebengine 
 
-sudo apt update
-sudo apt install -y python3-venv python3-pip binutils
-
-python3 -m venv .venv
-source .venv/bin/activate
-pip install --upgrade pip
-pip install pyinstaller cryptography pwinput qasync PyQt5 PyQtWebEngine
+pip install pwinput --break-system-packages
 
 pyinstaller --noconfirm --clean \
   --onefile \
