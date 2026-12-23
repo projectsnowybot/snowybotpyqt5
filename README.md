@@ -57,7 +57,7 @@ snowybot will need balance above 0.0144 for snowybot to potentially win against 
 
 When prompted by the console, enter your Just-Dice username, password, and optional 2FA code 
 
-(press Enter to skip 2FA if you do not have it enabled):
+(press Enter to skip 2FA if you do not have it enabled): also uknown if can use 2fa
 
         User: your_username
 
