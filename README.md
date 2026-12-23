@@ -19,7 +19,7 @@ Installation & Setup
 
 Choose your operating system below to install the required dependencies (PyQt5 and pwinput).
 
-# 1. Linux (Debian tr5x5e) 
+# 1. Linux (Debian trixie) 
 for just-dice.com
 
 Open your terminal and run the following commands and update package lists and install python3-pip if not already installed
