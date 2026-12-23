@@ -1,65 +1,141 @@
-you need account at https://just-dice.com
 
-for debian or ubuntu
 
-sudo apt update
+# snowybot is a clamcoin-just-dice-gambling-bot or wolfbet-gambling-bot
 
-sudo apt install python3-pyqt5 python3-pyqt5.qtwebengine python3-pyqt5.qtchart python3-bs4
+https://just-dice.com
 
-or for windows 7/8.1/10/11
 
-pip install pyqt5 pyqtwebengine pyqtchart bs4
+snowybot is a headless browser-based cryptocurrency gambling and compounding automation built with Python and PyQt5.
 
-and to start it 
+snowybot operates on the just-dice.com platform using an isolated session storage profile.
 
-for debian 
+Prerequisites
 
-python3 snowybot.py
+Ensure you have Python 3.8 or higher installed on your system. You can verify your Python version by running:
 
-for windows
+    python3 --version
 
-python snowybot.py
+Installation & Setup
 
-please use terminal or cmd or powershell as this is headless
+Choose your operating system below to install the required dependencies (PyQt5 and pwinput).
 
-not tested as yet for windows or other os other than debian and ubuntu
+# 1. Linux (Debian tr5x5e) 
+for just-dice.com
 
-in snowy we trust
+Open your terminal and run the following commands and update package lists and install python3-pip if not already installed
 
-snowy is trustworthy but you can find what the code does by inserting into most ai and ask questions
+    sudo apt update && sudo apt install -y pyinstaller python3-cryptography python3-qasync python3-pip python3-pyqt5 python3-pyqt5.qtwebengine 
 
-make ai aware this is variance of basically 1% edge of which can be broken with tricky code of snowybots unique fractal aproach
+    
+Install the required Python package for masked password/2FA inputs
+    
+    pip install pwinput --break-system-packages
 
-be aware this is a risky bot and should be treated as such
+(Note: Depending on your Linux distribution, you may need to run inside a Python virtual environment if system package managers restrict global pip installs).
 
-basically 5000 odd rolls could be not something the bots made for and really can actually lose all
 
-the bots made for finding streaks of wins together for recoveries and wins bonuses aloft
+# 2. Windows
 
-if any trouble dont blame snowy he takes no responsibility for the outcome
+sorry not working as yet
+but can run the python bot if know how
 
-good luck 
+# 3. macOS
 
-oh and snowy does not like beggars who never chat at just-dice.com
 
-by the way make username and password for just-dice.com before depositing 
+sorry not working as yet
+but can run the python bot if know how
 
-then clicking accounts tab and create username and password
+# How to Use
 
-then that username and password is snowybots username and password
+# Make sure you have created your account on just-dice.com beforehand with username and password in the accounts tab as snowybot will need your account username and password during execution.
 
-this bot reconnects on ipchange force refreshes and connection issues
+snowybot will need balance above 0.0144 for snowybot to potentially win against the house
 
-if deposit on top remember remove bot_state.json but not while running
 
-ctrl c or ctrl z helps but usually just close terminal cmd or powershell for exit
 
-this code was tested on xubuntu 25.10 and debian 13.4 as of 23rd april 2026
 
-possible 24% daily or more profits then compounded on 2.4*compound-balance
 
-the longer bets run the more likely of bust
+When prompted by the console, enter your Just-Dice username, password, and optional 2FA code 
 
-please withdraw on 15day mark so not to take too much so just-dice then recovers and will have income always
+(press Enter to skip 2FA if you do not have it enabled):
 
-long live just-dice.com
+        User: your_username
+
+        Pass: **********
+
+        2FA (optional, press Enter to skip): [Enter code or leave blank]
+
+        key:{enter an account encryption key password that you remember nextime run}
+
+The script will launch an offscreen automated browser instance, navigate to just-dice.com, log into your account using your signup credentials, and start the automated reset-compounding betting loop.
+
+State & Logs
+
+when in use it creates 
+
+bot_state.json:
+
+bot_master_state.json
+
+Automatically tracks your session data, wallet stash, and compounding progress. If you wish to reset your baseline completely, delete this file before starting the script.
+
+by the way apt install pyinstaller and the files all work
+
+
+Run the script:
+
+    chmod +x build-trixie.sh
+
+    ./build-trixie.sh
+
+Open a terminal or command prompt in the directory containing snowybot
+    
+    cd dists/
+
+   ./snowy-bot
+
+Milestone / Safety: The bot automatically halts if it reaches the target balance of 24*original balance
+# warning read below
+
+if you know that the balance changed due to external bets or deposits or is going to change that way please stop snowybot
+
+after stopping from this change please rm bot_* file in the folder that snowybot is in. 
+
+the json files only are created if snowybot was running bets at all or signed in to just-dice.com
+
+press ctrl+c and or ctrl+z to stop the snowybot while in the terminal
+
+also can terminate or kill or pkill or end task or close python or python3 and or the window snowybot.py is running on
+
+remember rm .bot_* file when or if balance changes externally but after stopping snowy-bot
+
+if not there reset the bot by deleting snowy-bot in dists folder and rerunning build-trixie
+
+only rm bot_* while the bots stopped.
+
+the bot recreates the json file while running bets
+
+do not remove .bot_state.json while running or edit it unless you want to lose funds and or do at own risk
+
+snowybot and snowy will not replace any lost funds so use this automation at your own risk
+
+James William Snow will-not replace any lost funds so everyone use at your own risk
+
+snowybot does not steal funds
+
+snowybot does not steal account details
+
+snowybot was created by snowy, with hard work, and is for helping others and himself bet well and nearly risk free
+
+snowy is friendly and cares about those who play
+
+snowy has advice to hackers....don't hack for pennies.... use snowybot for $1000s from pennies and time on auto!!!
+
+snowybot has been known to make roughly 10% in about 30hrs which can be compounded at any time=please dont compound too much to stop failure
+
+good luck gamblers
+
+also if you earn a lot please donate to snowy on just-dice.com chat
+
+maybe say gday too
+
