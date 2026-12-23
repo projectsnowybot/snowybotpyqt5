@@ -1,6 +1,6 @@
 
 
-# snowybot is a clamcoin-just-dice-gambling-bot or wolfbet-gambling-bot
+# snowybot is a clamcoin-just-dice-gambling-bot
 
 https://just-dice.com
 
