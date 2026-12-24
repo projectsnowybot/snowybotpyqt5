@@ -14,6 +14,7 @@ pyinstaller --noconfirm --clean \
   --hidden-import=cryptography \
   --hidden-import=cffi \
   --hidden-import=cryptography.fernet \
+  --hidden-import=PyQt5.QtWebEngineWidgets \
   --collect-all PyQtWebEngine \
   bot_clean_bundled.py
 
